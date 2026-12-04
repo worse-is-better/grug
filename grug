@@ -1,13 +1,18 @@
+# grug support alias just like bash
+alias ls='ls --color=auto'
 
-hello:
-    echo grug remove makefile
-    rm Makefile
-    echo grug only need grug
+bash:
+    echo grug bash make file
+    rm -v Makefile
+    git status
+    echo grug only file now!
 
-sorry:
+undo:
     git restore .
     echo grug bring it back
 
-ls:
-    ls
-    alias ls='ls --color=auto'
+help:
+    grug bash
+    echo haha grug call grug
+    echo makefile gone again
+
